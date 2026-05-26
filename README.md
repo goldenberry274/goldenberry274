@@ -1,5 +1,3 @@
-# Hi, I'm Eitan Beriy
-
 Computer Science student interested in:
 
 - Systems programming
