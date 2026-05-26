@@ -96,15 +96,6 @@ This directory should contain .pcap or .pcapng files.
 
 The folder must be located at the same directory level as the Python source code.
 
-## Example:
-
-project/
-│
-├── src/
-├── Recordings/
-├── res/
-└── README.md
-
 # Running the Program
 
 Run the Python script from the src directory:
