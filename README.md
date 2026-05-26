@@ -1,4 +1,4 @@
-Computer Science student interested in:
+## Computer Science student interested in:
 
 - Systems programming
 - Network programming
