@@ -37,16 +37,21 @@ Computer Science student interested in:
 
 ### Final Networking Media Project
 A research paper about analying pcap and pcapng files and a python script that analyzes these files and produces plots.
+https://github.com/goldenberry274/Final-Networking-Media-Project
 
 ### Coup Game
 A remaking of the game Coup in C++.
+https://github.com/goldenberry274/CoupGame
 
-### Final Networking Media Project
-A research paper about analying pcap and pcapng files and a python script that analyzes these files and produces plots.
+### Barber4U
+Android-based booking system for barbershops, built with Java and Firebase. Includes appointment scheduling, role-based access (Admin/Barber/Customer), real-time updates, and push notifications.
+https://github.com/14mohamad/barber4u-booking-app
 
-## Currently Learning
+### Cyber Detection Methods Project
+A specialized security framework for identifying and classifying malicious activity in the NPM ecosystem.
+The system applies machine learning techniques to detect malware-as-a-package by comparing known malicious packages against legitimate registry data.
+https://github.com/ShacharTs/Cyber-Detection-Methods-Project
 
-- Distributed systems
 - Lock-free programming
 - Cloud technologies
-- Advanced graph algorithms
+- Advance
