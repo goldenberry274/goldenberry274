@@ -52,6 +52,7 @@ A specialized security framework for identifying and classifying malicious activ
 The system applies machine learning techniques to detect malware-as-a-package by comparing known malicious packages against legitimate registry data.
 https://github.com/ShacharTs/Cyber-Detection-Methods-Project
 
+## Currently Learning
 - Lock-free programming
 - Cloud technologies
 - Advance
