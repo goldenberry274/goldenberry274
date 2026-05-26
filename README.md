@@ -1,124 +1,52 @@
-# Final Networking Media Project
+# Hi, I'm Eitan Beriy
 
-This repository contains the final project for the Communication Networks course at Ariel University.
+Computer Science student interested in:
 
-The project focuses on network traffic analysis, protocol inspection, and visualization of networking-related data extracted from packet captures.
+- Systems programming
+- Network programming
+- Game development
+- Cybersecurity
 
----
+## Languages
 
-# Project Structure
+- C++
+- C
+- Python
+- Java
+- JavaScript
 
-## Paper
+## Current Projects
 
-The paper written for this project is divided into three main sections:
+- Multithreaded graph server in C++
+- Coup-style strategy game with wxWidgets
+- Algorithm visualizer website
+- Malware detection research project
+- A pcap and pcapng file analyzer and research paper
 
-### 1. Technical Questions
-Answers to theoretical and technical questions related to communication networks and course material.
+## Technologies
 
-### 2. Research Summaries
-Summaries and discussions of various networking-related studies and technologies, including topics such as:
-- Modern encryption protocols
-- Network security
-- TLS-related technologies
-- Internet communication protocols
+- STL
+- Linux
+- Git
+- FastAPI
+- Docker
+- Godot
+- MongoDB
 
-### 3. Traffic Analysis & Plots
-Analysis and visualization of different networking fields extracted from captured traffic, including:
-- TCP header fields
-- TLS fields
-- IP header fields
+## Featured Repositories
 
-This section also includes explanations and interpretations of the generated plots.
+### Final Networking Media Project
+A research paper about analying pcap and pcapng files and a python script that analyzes these files and produces plots.
 
----
+### Coup Game
+A remaking of the game Coup in C++.
 
-# Source Code
+### Final Networking Media Project
+A research paper about analying pcap and pcapng files and a python script that analyzes these files and produces plots.
 
-The `src` directory contains the Python program used to analyze packet captures and generate plots for various networking protocol fields.
+## Currently Learning
 
-The program supports analysis of:
-- IP packets
-- TCP packets
-- TLS traffic
-
-Generated plots are automatically saved for later inspection.
-
----
-
-# Results
-
-The `res` directory contains:
-- All generated plots
-- Wireshark-generated visualizations
-- Plots created using the custom Python plot generator
-
----
-
-# Requirements
-
-## Python Version
-
-The project was developed using:
-Python 3.12.3
-
-## Python Packages
-
-os
-matplotlib.pyplot
-scapy.layers.inet
-scapy.layers.tls.all
-scapy.all
-datetime
-collections
-numpy
-
-## How to Install
-pip install matplotlib scapy numpy
-
-# Technologies Used
-This project was built using the following technologies and tools:
-
-Python 3.12.3
-Scapy
-Matplotlib
-NumPy
-Wireshark
-PCAP / PCAPNG packet analysis
-
-# How to Run
-## Folder Structure
-
-The program expects a directory named:
-
-## Recordings
-
-This directory should contain .pcap or .pcapng files.
-
-The folder must be located at the same directory level as the Python source code.
-
-# Running the Program
-
-Run the Python script from the src directory:
-
-python main.py
-
-## The program will:
-
-Check whether a Recordings directory exists
-Ask the user to choose a field to analyze
-Parse all .pcap and .pcapng files
-Generate plots for the selected field
-Save the generated plots into a plots directory
-
-If the plots directory does not exist, it will be created automatically.
-
-# Features
-
-Automatic parsing of packet capture files
-Visualization of networking protocol fields
-Support for TCP, TLS, and IP analysis
-Automatic plot generation and export
-Integration with Wireshark-based analysis
-
-```txt id="x4m90n"
-Python 3.12.3
+- Distributed systems
+- Lock-free programming
+- Cloud technologies
+- Advanced graph algorithms
